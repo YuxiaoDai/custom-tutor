@@ -1,5 +1,7 @@
 # custom-tutor
 
+![Courses are raw material, not a route: merge 2–4 courses, teach one block at a time, test without notes](assets/hero.png)
+
 **Courses are raw material, not a route.** Don't follow one course end to
 end: hand an AI 2–4 good courses plus your background, and let it be your
 editor (pick, cut, order) and your tutor (teach, test, grade).
